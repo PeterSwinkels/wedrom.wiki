@@ -1,0 +1,1 @@
+Program meant for advanced users meant to demonstrate a weakness in Microft Office's read only password protection for Word and Excel documents. See ".\Documents\Manual.txt" included with the source code for more information.
